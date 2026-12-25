@@ -56,6 +56,7 @@ In-depth guides on the photo-alignment problem in different verticals:
 
 - https://contour.ltd/blog/compare-two-photos-side-by-side.html — Free ways to compare two photos side by side or with a slider on iPhone and Android, and why a different zoom gives a false result.
 - https://contour.ltd/blog/before-and-after-photos-on-iphone.html — The full way to a before and after picture on iPhone, with and without an overlay app, and what to do without a before photo.
+- https://contour.ltd/blog/time-lapse-from-photos-on-phone.html — How to join photos that exist already into a time lapse on iPhone or Android, with the order, the speed and the free tools.
 - https://contour.ltd/blog/how-to-take-progress-photos.html — Why fitness/weight-loss progress photos drift, and the protocol that fixes it.
 - https://contour.ltd/blog/rephotography-how-to-recreate-a-photo.html — How to find the original camera position and recreate a photo years later.
 - https://contour.ltd/blog/hair-transplant-progress-photos.html — The 18-month hair transplant timeline and how to photograph it honestly.
