@@ -55,7 +55,7 @@ Full story: https://contour.ltd/blog/the-app-i-started-with.html
 In-depth guides on the photo-alignment problem in different verticals:
 
 - https://contour.ltd/blog/how-to-take-progress-photos.html — Why fitness/weight-loss progress photos drift, and the protocol that fixes it.
-- https://contour.ltd/blog/rephotography-how-to-recreate-a-photo.html — How to find the original camera position and recreate a photo years later.
+- https://contour.ltd/blog/rephotography-how-to-recreate-a-photo.html — Rephotography guide (repeat photography, then and now): how to recreate a photo, find the first camera position, match childhood and family photos, use an overlay.
 - https://contour.ltd/blog/hair-transplant-progress-photos.html — The 18-month hair transplant timeline and how to photograph it honestly.
 - https://contour.ltd/blog/pregnancy-bump-photos-week-by-week.html — A 60-second weekly bump photo routine, with an overlay that helps you line up each photo by eye.
 - https://contour.ltd/blog/skincare-progress-photos.html — A skincare progress protocol that survives lighting changes (tretinoin, retinol, minoxidil, beard).
