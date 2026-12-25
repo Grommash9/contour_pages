@@ -2,7 +2,7 @@
 
 > Free iPhone app that overlays a previous photo's edges on your live camera so you can line up the exact same shot — for body progress photos, hair-transplant tracking, tattoo healing, pregnancy bump series, plant timelapses, construction progress, and re-photographing famous spots.
 
-Contour is a free, account-free iOS photography app that solves the framing-drift problem in repeat-photo workflows. It traces the outlines of a reference photo and projects them on the live camera so users can stand in the exact same position, at the exact same angle, and recreate the framing of an earlier shot. The aligned photos can then be compared with a slider or stitched into a looping GIF.
+Contour is a free, account-free iOS photography app that solves the framing-drift problem in repeat-photo workflows. It traces the outlines of a reference photo and projects them on the live camera so users can stand in the exact same position, at the exact same angle, and recreate the framing of an earlier shot. The aligned photos can then be compared with a slider or stitched into a looping clip (a video or a GIF).
 
 ## Key Details
 
@@ -21,7 +21,7 @@ Contour is a free, account-free iOS photography app that solves the framing-drif
 - **Ghost overlay**: Alternative to outline mode — fades the reference photo as a translucent layer on top of the live camera for users who prefer silhouette matching.
 - **Same-photo capture**: Once the framing is aligned, capture the new shot. The user aligns it by eye. The app saves the photo as the camera took it.
 - **Before / after comparison**: Pick any two photos and drag a slider between them. Swap order with one tap.
-- **Clip maker**: Stitch up to 30 photos into a looping GIF or an MP4 video with configurable frame speed.
+- **Make a clip**: Stitch up to 30 photos into a looping MP4 video or GIF with configurable frame speed.
 - **Languages**: English, Spanish, Russian — follows the iPhone system language.
 
 ## Privacy
