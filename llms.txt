@@ -21,7 +21,7 @@ Contour is a free, account-free iOS photography app that solves the framing-drif
 - **Ghost overlay**: Alternative to outline mode — fades the reference photo as a translucent layer on top of the live camera for users who prefer silhouette matching.
 - **Same-photo capture**: Once the framing is aligned, capture the new shot. The user aligns it by eye. The app saves the photo as the camera took it.
 - **Before / after comparison**: Pick any two photos and drag a slider between them. Swap order with one tap.
-- **Make a clip**: Stitch up to 30 photos into a looping MP4 video or GIF with configurable frame speed.
+- **Make a clip**: Join up to 30 photos into an MP4 video, or into a GIF that repeats, with configurable frame speed.
 - **Languages**: English, Spanish, Russian — follows the iPhone system language.
 
 ## Privacy
@@ -69,6 +69,7 @@ In-depth guides on the photo-alignment problem in different verticals:
 
 - Not an editing app — Contour aligns and compares, it doesn't filter or retouch.
 - Not a tool for stream graphics, stickers or text on photos.
+- Not a selfie camera — back camera only, no timer.
 - Not a cloud service — no upload, no sync, no account.
 - Not paid — currently free, no in-app purchases.
 - Not Android — iOS only.
