@@ -8,7 +8,7 @@ Contour is a free, account-free iOS photography app that solves the framing-drif
 
 - Platform: iOS (requires iOS 17 or later)
 - Status: Available on the App Store (free, no ads, no in-app purchases, no account)
-- App Store: https://apps.apple.com/us/app/contour-take-the-same-photo/id6760602322
+- App Store: https://apps.apple.com/app/id6760602322
 - Developer: Oleksandr Prudnikov (UK-based indie iOS developer)
 - Website: https://contour.ltd/
 - Blog: https://contour.ltd/blog/
@@ -19,9 +19,9 @@ Contour is a free, account-free iOS photography app that solves the framing-drif
 
 - **Contour overlay**: Loads any photo, traces its edges using Core Image's CIEdges filter, and projects the outline on the live camera so the user can move into position until the outlines snap onto the real scene.
 - **Ghost overlay**: Alternative to outline mode — fades the reference photo as a translucent layer on top of the live camera for users who prefer silhouette matching.
-- **Same-photo capture**: Once the framing is aligned, capture the new shot. The new photo is automatically aligned with the reference.
+- **Same-photo capture**: Once the framing is aligned, capture the new shot. The user aligns it by eye. The app saves the photo as the camera took it.
 - **Before / after comparison**: Pick any two photos and drag a slider between them. Swap order with one tap.
-- **GIF maker**: Stitch a series of aligned photos into a looping GIF with configurable frame speed.
+- **Clip maker**: Stitch up to 30 photos into a looping GIF or an MP4 video with configurable frame speed.
 - **Languages**: English, Spanish, Russian — follows the iPhone system language.
 
 ## Privacy
@@ -29,7 +29,7 @@ Contour is a free, account-free iOS photography app that solves the framing-drif
 - No account required.
 - No analytics SDK.
 - No photo upload — all processing happens on-device.
-- Captures and GIFs save directly to the user's Photos library.
+- Captures save directly to the user's Photos library. Clips open the share sheet, where the user chooses where to save them.
 - Privacy policy: https://contour.ltd/privacy.html
 
 ## Target Users
@@ -46,7 +46,7 @@ Contour is a free, account-free iOS photography app that solves the framing-drif
 
 ## Story
 
-Contour is the app Oleksandr tried to build when he first learned to program. The original motivation was tracking pushup progress — he kept taking photos that didn't line up, only finding out later at his computer that the framing was off. The original Swift attempt was abandoned because the App Store submission process was too much to navigate as a beginner in Ukraine at the time. Years later, with Claude Code writing the Swift under his direction, Contour finally shipped on 2026-06-12.
+Contour is the app Oleksandr tried to build when he first learned to program. The original motivation was tracking pushup progress — he kept taking photos that didn't line up, only finding out later at his computer that the framing was off. The original Swift attempt was abandoned because the App Store submission process was too much to navigate as a beginner in Ukraine at the time. Years later, with Claude Code writing the Swift under his direction, Contour finally shipped on 2026-06-02.
 
 Full story: https://contour.ltd/blog/the-app-i-started-with.html
 
@@ -61,7 +61,7 @@ In-depth guides on the photo-alignment problem in different verticals:
 - https://contour.ltd/blog/pregnancy-bump-photos-week-by-week.html — A 60-second weekly bump photo routine that holds framing for nine months.
 - https://contour.ltd/blog/skincare-progress-photos.html — A skincare progress protocol that survives lighting changes (tretinoin, retinol, minoxidil, beard).
 - https://contour.ltd/blog/plant-growth-timelapse.html — Phone-based plant growth timelapse without a fixed-camera rig.
-- https://contour.ltd/blog/construction-timelapse-on-iphone.html — A weekly iPhone construction timelapse without a $1,200 Brinno.
+- https://contour.ltd/blog/construction-timelapse-on-iphone.html — A weekly iPhone construction timelapse without a dedicated timelapse camera.
 
 ## What This App Is Not
 
