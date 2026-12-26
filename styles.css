@@ -1624,9 +1624,6 @@ section > .container > p {
 }
 
 .overlay-card img {
-  display: block;
-  width: 100%;
-  height: auto;
   border-radius: var(--radius-md);
 }
 
