@@ -17,7 +17,7 @@ Contour is a free, account-free iOS photography app that solves the framing-drif
 
 ## Core Features
 
-- **Contour overlay**: Loads any photo, traces its edges using Core Image's CIEdges filter, and projects the outline on the live camera so the user can move into position until the outlines snap onto the real scene.
+- **Contour overlay**: Loads any photo, traces its edges using Core Image's CIEdges filter, and projects the outline on the live camera so the user can move into position until the outlines lie on the real scene.
 - **Ghost overlay**: Alternative to outline mode — fades the reference photo as a translucent layer on top of the live camera for users who prefer silhouette matching.
 - **Same-photo capture**: Once the framing is aligned, capture the new shot. The user aligns it by eye. The app saves the photo as the camera took it.
 - **Before / after comparison**: Pick any two photos and drag a slider between them. Swap order with one tap.
