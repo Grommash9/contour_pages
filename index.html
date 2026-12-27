@@ -406,7 +406,28 @@
 
     <script>
         const comparison = document.querySelector('.compare');
-        comparison.querySelector('input').addEventListener('input', event => comparison.style.setProperty('--split', `${event.target.value}%`));
+        const splitRange = comparison.querySelector('input');
+        const showSplit = () => comparison.style.setProperty('--split', `${splitRange.value}%`);
+        const moveSplitToPointer = event => {
+            const bounds = comparison.getBoundingClientRect();
+            splitRange.value = (event.clientX - bounds.left) / bounds.width * 100;
+            showSplit();
+        };
+        splitRange.addEventListener('input', showSplit);
+        window.addEventListener('pageshow', showSplit);
+        let splitBeforePress;
+        comparison.addEventListener('pointerdown', event => {
+            splitBeforePress = splitRange.value;
+            comparison.setPointerCapture(event.pointerId);
+        });
+        comparison.addEventListener('pointercancel', () => {
+            splitRange.value = splitBeforePress;
+            showSplit();
+        });
+        comparison.addEventListener('pointermove', event => {
+            if (comparison.hasPointerCapture(event.pointerId)) moveSplitToPointer(event);
+        });
+        comparison.addEventListener('click', moveSplitToPointer);
 
         if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
             const demoVideo = document.querySelector('.hero-visual video');
