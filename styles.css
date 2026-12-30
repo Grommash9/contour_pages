@@ -191,7 +191,7 @@ a { color: inherit; }
   box-shadow: 0 0 0 1.5px var(--phone-edge), 0 30px 70px rgba(0, 0, 0, 0.6);
 }
 
-.phone img, .phone video { width: 100%; }
+.phone img { width: 100%; }
 
 section { padding: var(--section-space) 0 0; }
 
@@ -229,7 +229,13 @@ section h2 { font-size: clamp(2.25rem, 5.4vw, 3.75rem); }
   font-size: 0.9375rem;
 }
 
-.hero-visual .phone { width: min(300px, 78vw); margin: 0 auto; }
+.hero-film {
+  overflow: hidden;
+  width: min(340px, 78vw);
+  margin: 0 auto;
+  border-radius: var(--radius-large);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+}
 .phone-note { text-align: center; }
 
 @media (min-width: 860px) {
